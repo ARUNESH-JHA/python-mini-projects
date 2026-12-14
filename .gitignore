@@ -1,0 +1,7 @@
+# saved passwords - never upload
+passwords.txt
+
+# editor/tool files
+.github/modernize/
+__pycache__/
+*.pyc
